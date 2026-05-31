@@ -1,0 +1,56 @@
+{
+    "firefox": ["firefox"],
+    "navegador": ["firefox"],
+    "internet": ["firefox"],
+
+    "terminal": [
+        "gnome-terminal",
+        "konsole",
+        "xfce4-terminal",
+        "xterm",
+        "kitty",
+        "alacritty",
+        "cmd"
+    ],
+
+    "console": [
+        "gnome-terminal",
+        "konsole",
+        "xfce4-terminal",
+        "xterm",
+        "kitty",
+        "alacritty",
+        "cmd"
+    ],
+
+    "matematica": [
+        "gnome-calculator",
+        "kcalc",
+        "galculator",
+        "mate-calc",
+        "calc"  
+    ],
+
+    "arquivos": [
+        "nautilus",
+        "dolphin",
+        "thunar",
+        "pcmanfm",
+        "explorer" 
+    ],
+
+    "explorador": [
+        "nautilus",
+        "dolphin",
+        "thunar",
+        "pcmanfm",
+        "explorer"
+    ],
+    "bloco de notas": [
+        "gnome-text-editor",
+        "gedit",
+        "kate",
+        "xed",
+        "mousepad"
+    ]
+}
